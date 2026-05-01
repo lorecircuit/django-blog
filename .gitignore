@@ -1,0 +1,6 @@
+db.sqlite3
+venv/
+blog/migrations/
+personal_blog/settings.py
+blog/__pycache__
+blog/models.py
